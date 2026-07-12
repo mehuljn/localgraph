@@ -1,0 +1,23 @@
+# Cloned Test Repositories
+fastapi/
+requests/
+
+# Compiled Executables & Binaries
+localgraph
+evaluate
+*.test
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Local Configuration & Database Cache
+.localgraph/
+*.db
+*.db-journal
+*.db-wal
+
+# Operating System Files
+.DS_Store
+Thumbs.db
